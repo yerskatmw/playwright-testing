@@ -32,7 +32,7 @@ export default defineConfig({
     trace: 'on-first-retry',
 
     /* 有头模式：执行时自动打开浏览器窗口，而不是后台 headless 运行 */
-    headless: false,
+    headless: true,
   },
 
   /* Configure projects for major browsers */

@@ -20,5 +20,5 @@ test('TestAmazon', async ({page}) => {
     await page.locator(`#twotabsearchtextbox`).fill(`hp laptop`);
     await page.locator(`#nav-search-submit-button`).click();
     await page.waitForTimeout(3000);
-    await page.screenshot({path:'amazon.png'});
+    await page.screenshot({path:'image/amazon.png'});
 });

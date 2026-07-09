@@ -24,5 +24,6 @@ test('BlazeDemo - search flights and validate 5 results', async ({page}) => {
         page.getByRole('button', {name: 'Choose This Flight'})
     ).toHaveCount(expectCount);
 
-    await page.pause();
+    // await page.pause();
 });
+//
