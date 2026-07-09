@@ -8,3 +8,10 @@ node_modules/
 /playwright/.auth/
 .idea/
 image/
+
+# playwright-bdd 生成的测试（由 bddgen 从 .feature 文件生成）
+/.features-gen/
+# 测试报告输出
+/cucumber_reports/
+# macOS
+.DS_Store

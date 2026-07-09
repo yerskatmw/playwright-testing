@@ -1,14 +1,24 @@
 {
-  "name": "playwright-testing",
-  "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {},
-  "devDependencies": {
-    "@playwright/test": "^1.61.1",
-    "@types/node": "^26.1.0"
-  }
+    "name": "playwright-testing",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "cucumbertest": "bddgen && playwright test --project=bdd",
+        "cucumbertags": "bddgen --tags \"@sanity\" && playwright test --project=bdd",
+        "cucumbertags2": "bddgen --tags \"@sanity or @ddt\" && playwright test --project=bdd",
+        "cucumbertagsreport": "bddgen --tags \"@sanity or @ddt\" && playwright test --project=bdd; node generate_cucumber_reports.js",
+        "cucumberalltest": "bddgen && playwright test --project=bdd; node generate_cucumber_reports.js"
+    },
+    "devDependencies": {
+        "@cucumber/cucumber": "^12.9.0",
+        "@playwright/test": "^1.61.1",
+        "@types/node": "^26.1.1",
+        "cucumber-html-reporter": "^7.2.0",
+        "playwright-bdd": "^9.2.0",
+        "typescript": "^7.0.2"
+    }
 }
